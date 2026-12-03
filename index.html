@@ -37,6 +37,32 @@
     @media (prefers-reduced-motion: reduce) {
       .hero-visual__orb { animation: none; }
     }
+    .pf-card__device-links {
+      display: flex;
+      gap: 10px;
+      margin: 12px 0;
+      opacity: 1;
+      transform: none;
+      transition: opacity .2s ease, transform .2s ease;
+    }
+    .pf-card:hover .pf-card__device-links,
+    .pf-card:focus-within .pf-card__device-links {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .pf-card__device-links a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      color: inherit;
+      border-radius: 8px;
+    }
+    .pf-card__device-links .icon { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.7; }
+    @media (hover: none) {
+      .pf-card__device-links { opacity: 1; transform: none; }
+    }
   </style>
 </head>
 <body>
@@ -339,6 +365,15 @@
                 <div class="pf-card__body" style="--tw:44%">
                   <h3 class="pf-card__title">Hollys Coffee 웹사이트</h3>
                   <p class="pf-card__desc">반응형 웹사이트 디자인</p>
+                  <div class="pf-card__device-links" aria-label="기기별 미리보기">
+                    <a href="https://www.figma.com/proto/wMlSNgvtKLvA3Hj7NIj1HZ/%EC%A0%95%EB%B3%B4%EB%B3%B4%EC%A1%B0%EC%84%A4%EA%B3%84?node-id=117-15&amp;p=f&amp;m=dev&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=7%3A55" target="_blank" rel="noopener noreferrer" aria-label="데스크탑 화면으로 상세보기">
+                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-monitor" /></svg>
+                    </a>
+                    <a href="https://www.figma.com/proto/wMlSNgvtKLvA3Hj7NIj1HZ/%EC%A0%95%EB%B3%B4%EB%B3%B4%EC%A1%B0%EC%84%A4%EA%B3%84?node-id=8918-26&p=f&t=bucPl6a3cIrTpU1q-0&scaling=scale-down&content-scaling=fixed&page-id=8918%3A25&starting-point-node-id=8918%3A26" target="_blank" rel="noopener noreferrer" aria-label="모바일 화면으로 상세보기">
+                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2" /><path d="M10 18.5h4" /></svg>
+                    </a>
+                  </div>
+                 
                 </div>
               </article>
 
@@ -347,6 +382,9 @@
                 <div class="pf-card__body">
                   <h3 class="pf-card__title">KOREA-웹사이트</h3>
                   <p class="pf-card__desc">사용자 흐름을 고려한<br />PC/모바일 앱 UI/UX 디자인</p>
+                  <a href="https://gyungmi1.github.io/korea/" target="_blank">사이트 보기
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow" /></svg>
+                  </a>
                 </div>
               </article>
 
@@ -355,14 +393,20 @@
                 <div class="pf-card__body">
                   <h3 class="pf-card__title">겨울 시즌 캠페인 콘텐츠</h3>
                   <p class="pf-card__desc">시즌 특성을 반영한 브랜드 프로모션 디자인</p>
+                  <a href="#">상세보기
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow" /></svg>
+                  </a>
                 </div>
               </article>
 
-              <article class="pf-card theme-light" data-category="other" style="background-image:url(portfolio/portfolio-04.jpg)">
-                <span class="pf-card__chip">Other</span>
+              <article class="pf-card pf-card--blueberry theme-light" data-category="web" style="background-image:url(portfolio/portfolio-04.jpg)">
+                <span class="pf-card__chip">Web</span>
                 <div class="pf-card__body">
-                  <h3 class="pf-card__title">사무용 가구 &amp; 패키지</h3>
-                  <p class="pf-card__desc">일에 집중하는 시간, 공간이 먼저 답합니다</p>
+                  <h3 class="pf-card__title">조앤박 블루베리</h3>
+                  <p class="pf-card__desc">햇살 머금은 보랏빛 한 알,<br />매일의 건강한 습관</p>
+                  <a href="https://gyungmi1.github.io/JP/" target="_blank" rel="noopener noreferrer">사이트 보기
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow" /></svg>
+                  </a>
                 </div>
               </article>
             </div>
@@ -377,6 +421,9 @@
                     <div class="pf-card__body">
                       <h3 class="pf-card__title">달바 브랜드 웹사이트</h3>
                       <p class="pf-card__desc">제품에 진심을 담은 브랜드 웹 디자인</p>
+                      <a href="#">사이트 보기
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow" /></svg>
+                      </a>
                     </div>
                   </article>
 
@@ -386,6 +433,9 @@
                     <div class="pf-card__body">
                       <h3 class="pf-card__title">모바일 주문 앱 UI</h3>
                       <p class="pf-card__desc">주문 흐름을 단순화한 모바일 앱 UI 디자인</p>
+                      <a href="https://www.figma.com/proto/6fpHLVcNOpxdaEpNxrAD6K/Coffee-Shop-App-UI-UX-Design--Community-?node-id=104-72&amp;p=f&amp;t=OgAhmd51JWA2h7qt-0&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=104%3A66" target="_blank" rel="noopener noreferrer">상세보기
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow" /></svg>
+                      </a>
                     </div>
                   </article>
 
@@ -395,6 +445,9 @@
                     <div class="pf-card__body">
                       <h3 class="pf-card__title">크리스마스 프로모션</h3>
                       <p class="pf-card__desc">시즌 한정 케이크 비주얼 &amp; 배너 디자인</p>
+                      <a href="#">상세보기
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow" /></svg>
+                      </a>
                     </div>
                   </article>
 
@@ -404,6 +457,9 @@
                     <div class="pf-card__body">
                       <h3 class="pf-card__title">Hollys Coffee 패키지</h3>
                       <p class="pf-card__desc">브랜드 아이덴티티를 담은 패키지 디자인</p>
+                      <a href="#">상세보기
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow" /></svg>
+                      </a>
                     </div>
                   </article>
                 </div>
