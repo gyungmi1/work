@@ -614,6 +614,7 @@ textarea {
   gap: 12px;
   font-size: 18px;
 }
+.profile-card__list li .profile-card__email { font-size: 17px; }
 
 .profile-card__list svg {
   width: 22px;
@@ -1097,6 +1098,7 @@ textarea {
 .contact-row span:last-child {
   overflow-wrap: anywhere;
 }
+.contact-row__email { font-size: 17px; }
 
 /* ───────── Modal ───────── */
 .modal {
